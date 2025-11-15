@@ -7,7 +7,7 @@ function App() {
   const [count, setCount] = useState(0)
 
   const user = "unused var";
-  console.log(user);
+  // console.log(user);
 
   return (
     <>
